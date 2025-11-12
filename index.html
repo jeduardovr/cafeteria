@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Especialidad - Artesanal y Premium</title>
+  <meta name="description" content="Descubre el arte del café de especialidad. Granos seleccionados, métodos artesanales, experiencia única.">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <h1 class="logo-text">CAFÉ ÉLITE</h1>
+      </div>
+      <nav class="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#menu" class="nav-link">Menú</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <div class="social-links">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2 class="hero-title">El Arte del Café de Especialidad</h2>
+      <p class="hero-subtitle">Granos seleccionados · Métodos artesanales · Experiencia única</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Explorar Menú</a>
+        <a href="https://wa.me/1234567890?text=Hola,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Pedir Ahora</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="assets/portada.png" alt="Café especialidad con arte latte" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2 class="section-title">Nuestro Menú</h2>
+      <p class="section-subtitle">Cada bebida es una obra de arte elaborada con pasión</p>
+      
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-category="espresso">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+            <line x1="6" y1="1" x2="6" y2="4"></line>
+            <line x1="10" y1="1" x2="10" y2="4"></line>
+            <line x1="14" y1="1" x2="14" y2="4"></line>
+          </svg>
+          <span>Espresso</span>
+        </button>
+        <button class="tab-btn" data-category="cold">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+          <span>Fríos</span>
+        </button>
+        <button class="tab-btn" data-category="specialty">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span>Especialidad</span>
+        </button>
+        <button class="tab-btn" data-category="pastries">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span>Repostería</span>
+        </button>
+      </div>
+
+      <!-- Menu Content -->
+      <div class="menu-content">
+        <!-- Espresso Category -->
+        <div class="menu-category active" data-category="espresso">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/expresso.png" alt="Espresso" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Espresso</h3>
+                <p class="menu-item-description">Shot puro de café concentrado y aromático</p>
+                <p class="menu-item-price">$3.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/capuccino.png" alt="Cappuccino" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Cappuccino</h3>
+                <p class="menu-item-description">Espresso con leche vaporizada y espuma cremosa</p>
+                <p class="menu-item-price">$4.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/latte.png" alt="Latte" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Latte</h3>
+                <p class="menu-item-description">Espresso suave con leche sedosa y arte latte</p>
+                <p class="menu-item-price">$4.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/americano.png" alt="Americano" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Americano</h3>
+                <p class="menu-item-description">Espresso diluido con agua caliente</p>
+                <p class="menu-item-price">$3.75</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/flatwhite.png" alt="Flat White" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Flat White</h3>
+                <p class="menu-item-description">Espresso doble con microespuma aterciopelada</p>
+                <p class="menu-item-price">$4.75</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/macchiato.png" alt="Macchiato" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Macchiato</h3>
+                <p class="menu-item-description">Espresso marcado con espuma de leche</p>
+                <p class="menu-item-price">$3.75</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cold Category -->
+        <div class="menu-category" data-category="cold">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/latte_helado.png" alt="Latte Helado" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Latte Helado</h3>
+                <p class="menu-item-description">Espresso frío con leche sobre hielo</p>
+                <p class="menu-item-price">$5.00</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/cold_brew.png" alt="Cold Brew" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Cold Brew</h3>
+                <p class="menu-item-description">Café extraído en frío por 12 horas</p>
+                <p class="menu-item-price">$5.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/frappe.png" alt="Frappé" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Frappé</h3>
+                <p class="menu-item-description">Bebida helada batida con hielo y crema</p>
+                <p class="menu-item-price">$6.00</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/nitro_coldbrew.png" alt="Nitro Cold Brew" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Nitro Cold Brew</h3>
+                <p class="menu-item-description">Cold brew infusionado con nitrógeno</p>
+                <p class="menu-item-price">$6.50</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specialty Category -->
+        <div class="menu-category" data-category="specialty">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/mocha.png" alt="Mocha" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Mocha</h3>
+                <p class="menu-item-description">Espresso con chocolate y crema batida</p>
+                <p class="menu-item-price">$5.25</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/caramel_macchiato.png" alt="Caramel Macchiato" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Caramel Macchiato</h3>
+                <p class="menu-item-description">Espresso con vainilla, leche y caramelo</p>
+                <p class="menu-item-price">$5.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/pour_over.png" alt="Pour Over" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Pour Over</h3>
+                <p class="menu-item-description">Método manual de vertido, café de origen único</p>
+                <p class="menu-item-price">$6.00</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/aero_press.png" alt="AeroPress" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">AeroPress</h3>
+                <p class="menu-item-description">Café por presión, perfil limpio y brillante</p>
+                <p class="menu-item-price">$5.75</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/affogato.png" alt="Affogato" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Affogato</h3>
+                <p class="menu-item-description">Helado de vainilla ahogado en espresso</p>
+                <p class="menu-item-price">$6.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/spanish_latte.png" alt="Spanish Latte" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Spanish Latte</h3>
+                <p class="menu-item-description">Espresso con leche condensada dulce</p>
+                <p class="menu-item-price">$5.50</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pastries Category -->
+        <div class="menu-category" data-category="pastries">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/croissant.png" alt="Croissant" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Croissant</h3>
+                <p class="menu-item-description">Hojaldrado francés, mantequilla artesanal</p>
+                <p class="menu-item-price">$3.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/pan_chocolate.png" alt="Pain au Chocolat" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Pain au Chocolat</h3>
+                <p class="menu-item-description">Hojaldre relleno de chocolate belga</p>
+                <p class="menu-item-price">$4.00</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/muffin_arandanos.png" alt="Muffin" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Muffin de Arándanos</h3>
+                <p class="menu-item-description">Muffin casero con arándanos frescos</p>
+                <p class="menu-item-price">$3.75</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/pastel_zanahoria.png" alt="Carrot Cake" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Carrot Cake</h3>
+                <p class="menu-item-description">Bizcocho de zanahoria con frosting de queso</p>
+                <p class="menu-item-price">$5.00</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/brownie.png" alt="Brownie" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Brownie</h3>
+                <p class="menu-item-description">Brownie de chocolate intenso y jugoso</p>
+                <p class="menu-item-price">$4.50</p>
+              </div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-image">
+                <img src="assets/cheesecake.png" alt="Cheesecake" loading="lazy">
+              </div>
+              <div class="menu-item-content">
+                <h3 class="menu-item-title">Cheesecake</h3>
+                <p class="menu-item-description">Tarta de queso cremosa con coulis de frutos rojos</p>
+                <p class="menu-item-price">$5.50</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Visítanos</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+              <h3>Dirección</h3>
+              <p>Calle Principal #123<br>Ciudad, País</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <div>
+              <h3>Teléfono</h3>
+              <p>+1 (234) 567-890</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <div>
+              <h3>Horario</h3>
+              <p>Lun - Vie: 7:00 AM - 8:00 PM<br>Sáb - Dom: 8:00 AM - 9:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13457.178538355653!2d-116.87925494999999!3d32.518277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d93ffd37a315fd%3A0x47e9eb3be7c3ed98!2sD&#39;Volada!5e0!3m2!1ses-419!2smx!4v1762989602274!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3 class="logo-text">CAFÉ ÉLITE</h3>
+          <p>El arte del café de especialidad</p>
+        </div>
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#menu">Menú</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Café Élite. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/1234567890?text=Hola,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer" class="whatsapp-button" aria-label="Contactar por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
